@@ -1,6 +1,6 @@
 asgiref==3.13.0
 beautifulsoup4==4.15.0
-dj-database-url==3.1.2
+dj-database-url==3.2.0
 Django==5.2.19
 feedparser==6.0.14
 gunicorn==27.0.1
